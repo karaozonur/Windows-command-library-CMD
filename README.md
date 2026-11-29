@@ -227,17 +227,6 @@ Bu depodaki komutlar Windows sisteminde değişiklik yapabilir.
 
 Komutları kullanmadan önce açıklamalarını okuyun ve önemli verilerinizi yedekleyin.
 
-## Katkıda Bulunma
-
-Projeye yeni komutlar, BAT dosyaları veya PowerShell betikleri ekleyebilirsiniz.
-
-Katkı sağlarken:
-
-1. Komutun ne işe yaradığını açıklayın.
-2. Kullanım örneği ekleyin.
-3. Yönetici izni gerekip gerekmediğini belirtin.
-4. Olası riskleri ve yan etkileri açıklayın.
-5. Aynı işi yapan mevcut bir komut varsa gereksiz tekrar oluşturmayın.
 
 ## Lisans
 
