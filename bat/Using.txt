@@ -1,0 +1,6 @@
+BACKUP_DIR Yedeklerin kaydedileceği klasör.
+DB_HOST Veritabanı sunucu adresi.
+DB_PORT Veritabanı portu.
+DB_USER Veritabanı kullanıcı adı.
+DB_NAME Yedeklenecek veritabanı.
+DUMP_EXE Yedekleme aracının tam dosya yolu.
